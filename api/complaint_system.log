@@ -1,0 +1,19 @@
+2025-09-13 14:04:53 - User login successful: principal@hexagonsquad.com (admin)
+2025-09-13 14:05:15 - User login successful: cs.teacher@hexagonsquad.com (teacher)
+2025-09-13 14:05:44 - User login successful: alice.student@hexagonsquad.com (student)
+2025-09-13 14:17:27 - User login successful: principal@hexagonsquad.com (admin)
+2025-09-13 14:19:53 - User registered successfully: test1757773193@example.com (student) - ID: 12
+2025-09-13 14:20:27 - User registered successfully: apitest1757773227@hexagonsquad.com (student) - ID: 13
+2025-09-13 14:20:27 - User login successful: alice.student@hexagonsquad.com (student)
+2025-09-13 14:22:22 - User registered successfully: neel@gmail.com (student) - ID: 14
+2025-09-13 14:22:31 - User login successful: neel@gmail.com (student)
+2025-09-13 14:28:36 - User login successful: neel@gmail.com (student)
+2025-09-13 14:29:06 - New complaint submitted: ID 6 by user 14
+2025-09-13 14:29:50 - User login successful: cs.teacher@hexagonsquad.com (teacher)
+2025-09-13 14:31:02 - User login successful: neel@gmail.com (student)
+2025-09-13 14:45:05 - User login successful: neel@gmail.com (student)
+2025-09-13 14:47:50 - User login successful: neel@gmail.com (student)
+2025-09-13 14:54:30 - User login successful: principal@hexagonsquad.com (admin)
+2025-09-13 14:57:38 - User login successful: neel@gmail.com (student)
+2025-09-13 15:04:49 - User login successful: neel@gmail.com (student)
+2025-09-13 15:10:24 - User login successful: neel@gmail.com (student)
